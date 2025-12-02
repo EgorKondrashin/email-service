@@ -3,7 +3,9 @@ name = "tasks-yougile1"
 version = "0.1.0"
 description = "Add your description here"
 requires-python = ">=3.13"
-dependencies = []
+dependencies = [
+    "faststream[cli,nats]>=0.6.3",
+]
 
 [dependency-groups]
 dev = [
@@ -149,4 +151,3 @@ exclude_lines = [
     "raise NotImplementedError",
     "return NotImplemented"
 ]
-
